@@ -1,7 +1,6 @@
 .wit/
 .witignore
 .venv
-secret.txt
 core.py
 wit.py
 requirements.txt
