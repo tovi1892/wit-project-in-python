@@ -1,3 +1,6 @@
 click
-matplotlib
 requests
+fastapi
+uvicorn
+python-multipart
+matplotlib

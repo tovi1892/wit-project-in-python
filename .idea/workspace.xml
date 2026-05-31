@@ -2,25 +2,12 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="5c1ffb8f-a374-4b2a-a30f-ea4dfa220810" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/client/file2.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/client/test.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/server/analyzer.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/server/main.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/server/visualizer.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/wit-project-in-python.iml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.wit/commits/28ba302d-5450-48fb-a510-95d39eb6b364/file.txt" beforeDir="false" afterPath="$PROJECT_DIR$/.wit/commits/28ba302d-5450-48fb-a510-95d39eb6b364/file.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/client/test2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/client/test3.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.wit/metadata.json" beforeDir="false" afterPath="$PROJECT_DIR$/.wit/metadata.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.wit/staging/file.txt" beforeDir="false" afterPath="$PROJECT_DIR$/.wit/staging/file.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.witignore" beforeDir="false" afterPath="$PROJECT_DIR$/.witignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/core.py" beforeDir="false" afterPath="$PROJECT_DIR$/client/core.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/file.txt" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/wit.py" beforeDir="false" afterPath="$PROJECT_DIR$/client/wit.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -51,6 +38,7 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
     "Python.analyzer.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
