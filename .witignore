@@ -1,4 +1,5 @@
 .wit/
+.git/
 .witignore
 .venv
 core.py
